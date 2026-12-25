@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hendika Arif M. — Independent Exoplanet Researcher</title>
+  <meta name="description" content="Official research portfolio of Hendika Arif M. (ORCID: 0009-0006-9543-6975), Independent Exoplanet Researcher & Developer of the NASA TESS BLS Exoplanet Hunter Pipeline." />
+  <style>
+    :root {
+      --bg: #03050a; --card: #0b0f19; --border: #1e293b;
+      --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8;
+      --gold: #fbbf24; --green: #a6ce39;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top, #0f172a 0%, var(--bg) 60%);
+      color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6; padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    .hero {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 1.75rem;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 2rem; margin-bottom: 2rem;
+    }
+    .avatar {
+      width: 112px; height: 112px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--accent); box-shadow: 0 0 24px rgba(56,189,248,0.25);
+    }
+    .hero-info h1 { font-size: 1.85rem; letter-spacing: -0.02em; }
+    .role { color: var(--accent); font-weight: 600; font-size: 1rem; margin: 0.25rem 0 0.75rem; }
+    .quote { color: var(--muted); font-style: italic; font-size: 0.95rem; margin-bottom: 1rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .btn {
+      display: inline-block; padding: 0.45rem 0.9rem; border-radius: 8px;
+      font-size: 0.85rem; font-weight: 600; text-decoration: none;
+      border: 1px solid var(--border); background: #111827; color: var(--text); transition: 0.2s;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn-orcid { border-color: rgba(166,206,57,0.4); color: var(--green); }
+    .btn-doi { border-color: rgba(56,189,248,0.4); color: var(--accent); }
+    .btn-kofi { border-color: rgba(251,191,36,0.4); color: var(--gold); }
+    h2 { font-size: 1.25rem; margin-bottom: 1rem; color: var(--text); border-left: 3px solid var(--accent); padding-left: 0.75rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; margin-bottom: 2rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.75rem 0.6rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    code { background: #1e293b; padding: 0.15rem 0.4rem; border-radius: 4px; color: var(--gold); font-size: 0.85rem; }
+    .plot-img { width: 100%; border-radius: 10px; border: 1px solid var(--border); margin-top: 0.75rem; }
+    .caption { color: var(--muted); font-size: 0.82rem; margin-top: 0.5rem; text-align: center; }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 2.5rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <img id="av" alt="Hendika Arif M." class="avatar" />
+      <div class="hero-info">
+        <h1>Hendika Arif M.</h1>
+        <div class="role">Independent Exoplanet Researcher &bull; Information Technology Student</div>
+        <p class="quote">&ldquo;Sooner or later, either we find them or they find us.&rdquo;</p>
+        <div class="links">
+          <a id="lk-orcid" target="_blank" class="btn btn-orcid">ORCID: 0009-0006-9543-6975</a>
+          <a id="lk-doi" target="_blank" class="btn btn-doi">Zenodo DOI: 10.5281/zenodo.25630241</a>
+          <a id="lk-gh" target="_blank" class="btn">GitHub Pipeline (V10.0)</a>
+          <a id="lk-kofi" target="_blank" class="btn btn-kofi">Support Research (Ko-fi)</a>
+        </div>
+      </div>
+    </section>
+
+    <h2>About &amp; Research Focus</h2>
+    <div class="card">
+      <p>
+        Independent exoplanet researcher based in West Java, Indonesia, specializing in automated transit-photometry pipelines for public <strong>NASA TESS</strong> (<em>Transiting Exoplanet Survey Satellite</em>) light curves. Creator of <strong>BLS Exoplanet Hunter V10.0</strong>, an open-source Python system integrating multi-sector light curve stitching, Box Least Squares (BLS) periodogram searches, habitable-zone parameter modeling, and 3-layer false-positive vetting.
+      </p>
+    </div>
+
+    <h2>Logged Uncataloged Candidates</h2>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>Target ID</th><th>TESS Sector</th><th>Orbital Period</th><th>Depth</th><th>Archival Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>TIC 286204798</strong></td><td>Sector 83</td><td><code>4.54418 d</code></td><td><code>~0.19%</code></td><td>Submitted to ExoFOP-TESS (<code>ESD-4257</code>)</td></tr>
+          <tr><td><strong>TIC 142607687</strong></td><td>Sector 87</td><td><code>2.65184 d</code></td><td><code>~0.12%</code></td><td>Logged &amp; Archived</td></tr>
+          <tr><td><strong>TIC 78712480</strong></td><td>Sector 90</td><td><code>2.23892 d</code></td><td><code>~0.35%</code></td><td>Logged &amp; Archived</td></tr>
+        </tbody>
+      </table>
+      <img id="plt" alt="TIC 286204798 Diagnostic Plot" class="plot-img" />
+      <div class="caption">Figure 1: Multi-panel transit detection and odd/even eclipse vetting for uncataloged candidate TIC 286204798 (Sector 83).</div>
+    </div>
+
+    <footer>
+      &copy; 2026 Hendika Arif M. &bull; ORCID: 0009-0006-9543-6975 &bull; Data sourced from NASA TESS / MAST Archive.
+    </footer>
+  </div>
+  <script>
+    const h = "https:/" + "/";
+    document.getElementById("av").src = h + ["https://githubusercontent.com", "masend1"].join("/");
+    document.getElementById("lk-orcid").href = h + ["orcid.org", "0009-0006-9543-6975"].join("/");
+    document.getElementById("lk-doi").href = h + ["doi.org", "10.5281", "zenodo.25630241"].join("/");
+    document.getElementById("lk-gh").href = h + ["github.com", "masend1", "riset-nasa"].join("/");
+    document.getElementById("lk-kofi").href = h + ["ko-fi.com", "masend1"].join("/");
+    document.getElementById("plt").src = h + ["https://githubusercontent.com", "masend1", "riset-nasa", "main", "V9_CANDIDATE_TIC_286204798_S83.png"].join("/");
+  </script>
+</body>
+</html>
